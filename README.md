@@ -4,10 +4,10 @@
 
 [English](README_EN.md) | 中文
 
-![GitHub stars](https://img.shields.io/github/stars/windy-0-0/dsh-session-lock?style=flat-square)
-![License](https://img.shields.io/github/license/windy-0-0/dsh-session-lock?style=flat-square)
-![Release](https://img.shields.io/github/v/release/windy-0-0/dsh-session-lock?style=flat-square)
-![CI](https://img.shields.io/github/actions/workflow/status/windy-0-0/dsh-session-lock/ci.yml?style=flat-square)
+![GitHub stars](https://img.shields.io/github/stars/Mizar-Silexeth/dsh-session-lock?style=flat-square)
+![License](https://img.shields.io/github/license/Mizar-Silexeth/dsh-session-lock?style=flat-square)
+![Release](https://img.shields.io/github/v/release/Mizar-Silexeth/dsh-session-lock?style=flat-square)
+![CI](https://img.shields.io/github/actions/workflow/status/Mizar-Silexeth/dsh-session-lock/ci.yml?style=flat-square)
 ![零 host 依赖](https://img.shields.io/badge/host-zero%20state-4CAF50?style=flat-square)
 ![基于 Web Locks API](https://img.shields.io/badge/built%20on-Web%20Locks%20API-1565C0?style=flat-square)
 
@@ -60,7 +60,7 @@ npm install dsh-session-lock
 
 ### 方式二：从 Release 安装
 
-从 [Releases](https://github.com/windy-0-0/dsh-session-lock/releases) 下载 `dsh-session-lock-*.tgz`，解压后作为本地 bundle 装配。
+从 [Releases](https://github.com/Mizar-Silexeth/dsh-session-lock/releases) 下载 `dsh-session-lock-*.tgz`，解压后作为本地 bundle 装配。
 
 ### 方式三：dsh-super-injector 生态（免重启热装配）
 
@@ -143,7 +143,7 @@ A：配合 dsh-super-injector ≥ 0.3.4 的注入 epoch 机制：注入含 UI �
 ## 🛠 开发与构建
 
 ```bash
-git clone https://github.com/windy-0-0/dsh-session-lock.git
+git clone https://github.com/Mizar-Silexeth/dsh-session-lock.git
 cd dsh-session-lock
 npm install
 npm run build:all    # tsc（host）+ tsdown（client → lib/client.js）
@@ -163,7 +163,7 @@ npm run build:all    # tsc（host）+ tsdown（client → lib/client.js）
 
 ## 📜 License
 
-[BSD-3-Clause](LICENSE) © 2026 windy-0-0
+[BSD-3-Clause](LICENSE) © 2026 Mizar-Silexeth
 
 ---
 

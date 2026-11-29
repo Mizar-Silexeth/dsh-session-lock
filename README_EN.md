@@ -4,10 +4,10 @@
 
 English | [中文](README.md)
 
-![GitHub stars](https://img.shields.io/github/stars/windy-0-0/dsh-session-lock?style=flat-square)
-![License](https://img.shields.io/github/license/windy-0-0/dsh-session-lock?style=flat-square)
-![Release](https://img.shields.io/github/v/release/windy-0-0/dsh-session-lock?style=flat-square)
-![CI](https://img.shields.io/github/actions/workflow/status/windy-0-0/dsh-session-lock/ci.yml?style=flat-square)
+![GitHub stars](https://img.shields.io/github/stars/Mizar-Silexeth/dsh-session-lock?style=flat-square)
+![License](https://img.shields.io/github/license/Mizar-Silexeth/dsh-session-lock?style=flat-square)
+![Release](https://img.shields.io/github/v/release/Mizar-Silexeth/dsh-session-lock?style=flat-square)
+![CI](https://img.shields.io/github/actions/workflow/status/Mizar-Silexeth/dsh-session-lock/ci.yml?style=flat-square)
 ![zero host deps](https://img.shields.io/badge/host-zero%20state-4CAF50?style=flat-square)
 ![Web Locks API](https://img.shields.io/badge/built%20on-Web%20Locks%20API-1565C0?style=flat-square)
 
@@ -60,7 +60,7 @@ Then add the package to your profile bundles (`dsh.plugin add dsh-session-lock`,
 
 ### Option 2: Release tarball
 
-Grab `dsh-session-lock-*.tgz` from the [Releases](https://github.com/windy-0-0/dsh-session-lock/releases) page and mount it as a local bundle.
+Grab `dsh-session-lock-*.tgz` from the [Releases](https://github.com/Mizar-Silexeth/dsh-session-lock/releases) page and mount it as a local bundle.
 
 ### Option 3: dsh-super-injector ecosystem (restart-free)
 
@@ -143,7 +143,7 @@ A: With dsh-super-injector ≥ 0.3.4, injecting a UI plugin bumps a reload epoch
 ## 🛠 Development
 
 ```bash
-git clone https://github.com/windy-0-0/dsh-session-lock.git
+git clone https://github.com/Mizar-Silexeth/dsh-session-lock.git
 cd dsh-session-lock
 npm install
 npm run build:all    # tsc (host) + tsdown (client → lib/client.js)
@@ -163,7 +163,7 @@ Bug reports, feature ideas, PRs, and translations are all welcome. Please keep:
 
 ## 📜 License
 
-[BSD-3-Clause](LICENSE) © 2026 windy-0-0
+[BSD-3-Clause](LICENSE) © 2026 Mizar-Silexeth
 
 ---
 
