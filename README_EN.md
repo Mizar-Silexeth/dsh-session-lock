@@ -62,9 +62,9 @@ Then add the package to your profile bundles (`dsh.plugin add dsh-session-lock`,
 
 Grab `dsh-session-lock-*.tgz` from the [Releases](https://github.com/Mizar-Silexeth/dsh-session-lock/releases) page and mount it as a local bundle.
 
-### Option 3: dsh-super-injector ecosystem (restart-free)
+### Option 3: plugin-injector ecosystem (restart-free)
 
-In a dsh-super-injector environment, call `dev_inject_plugin <this-directory>` — open pages hot-reload within seconds.
+In a plugin-injector environment, call `inject-plugin <this-directory>` — open pages hot-reload within seconds.
 
 ## 🚀 Quick demo (30 seconds)
 
@@ -138,7 +138,7 @@ A: Negligible. One lock request per session; zero overhead while holding it; the
 A: Skipped automatically — no UI registered, behavior identical to the plugin not being installed.
 
 **Q: What is the "hot-reload" mentioned after v0.1.1?**
-A: With dsh-super-injector ≥ 0.3.4, injecting a UI plugin bumps a reload epoch; open pages poll every 2.5 s and reload automatically. No manual F5 needed.
+A: With plugin-injector ≥ 0.3.4, injecting a UI plugin bumps a reload epoch; open pages poll every 2.5 s and reload automatically. No manual F5 needed.
 
 ## 🛠 Development
 
