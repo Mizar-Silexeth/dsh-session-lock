@@ -7,7 +7,7 @@
  *   - 接管 = BroadcastChannel 通知持锁页释放 + 本页重新竞争锁；
  *   - 标签页关闭/切换会话时锁自动释放（Web Locks 语义）。
  *
- * 注册点：conversation.input.dock（id: dsh-session-lock, order 25）。
+ * 注册点：无（输入坞徽标已移除；不再用 CSS 隐藏任何 UI）。
  * 依赖：react / react-dom 由宿主提供（peer）；不依赖任何 host 服务。
  */
 import * as React from 'react'
@@ -224,8 +224,6 @@ function SessionLockDock({ sessionId }: { sessionId?: string }): React.ReactElem
   )
 }
 
-export function apply(ctx: ClientContext): void {
-  ctx.effect(() => ctx.slots.inject('conversation.input.dock', () =>
-    ctx.slots.register({ name: "conversation.input.dock", id: "dsh-session-lock", order: 25, label: () => "会话锁" }, SessionLockDock),
-  ), 'dsh-session-lock: input dock')
+export function apply(_ctx: ClientContext): void {
+  // The lock remains enforced by the Host; the noisy input-dock badge is intentionally not registered.
 }
