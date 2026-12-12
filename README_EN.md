@@ -53,7 +53,7 @@ The lock-owning tab shows only a subtle one-line hint:
 ### Option 1: npm (recommended)
 
 ```bash
-npm install dsh-session-lock
+dsh plugin --profile web add github:Mizar-Silexeth/dsh-session-lock
 ```
 
 Then add the package to your profile bundles (`dsh.plugin add dsh-session-lock`, or append it to the `dsh.profile.bundles` array in the profile `package.json`) and restart dsh.
