@@ -50,10 +50,11 @@
 
 ## 📦 安装
 
-### 方式一：npm（推荐）
+### 方式一：DSH 官方插件命令（推荐）
 
 ```bash
-npm install dsh-session-lock
+# 官方安装路径（npm 上的同名包不是本项目，请勿用它安装）
+dsh plugin --profile web add github:Mizar-Silexeth/dsh-session-lock
 ```
 
 然后把包名加入 profile 的 bundles 列表（`dsh.plugin add dsh-session-lock`，或手动写入 profile `package.json` 的 `dsh.profile.bundles` 数组），重启 dsh。
