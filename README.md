@@ -63,9 +63,9 @@ dsh plugin --profile web add github:Mizar-Silexeth/dsh-session-lock
 
 从 [Releases](https://github.com/Mizar-Silexeth/dsh-session-lock/releases) 下载 `dsh-session-lock-*.tgz`，解压后作为本地 bundle 装配。
 
-### 方式三：plugin-injector 生态（免重启热装配）
+### 方式三：本机开发环境免重启热装配（需自备插件注入器）
 
-在 plugin-injector 环境中调用 `inject-plugin <本插件目录>`，页面会在数秒内自动刷新并生效。
+在具备运行时注入能力的本机开发环境里，把本插件目录交给注入接口即可免重启生效；普通用户请用方式一或方式二。
 
 ## 🚀 快速体验（30 秒）
 
@@ -139,7 +139,7 @@ A：可忽略。每会话一次锁请求 + 持锁期间零开销；锁状态提�
 A：自动跳过——不注册任何 UI，行为与未安装插件完全一致。
 
 **Q：v0.1.1 之后为什么有"自动生效"？**
-A：配合 plugin-injector ≥ 0.3.4 的注入 epoch 机制：注入含 UI 的插件后页面端 2.5 秒轮询发现变更并自动整页刷新，无需手动 F5（本插件是该机制的早期受益者之一）。
+A：配合运行时注入器的 reload epoch 机制：注入含 UI 的插件后页面端 2.5 秒轮询发现变更并自动整页刷新，无需手动 F5（本插件是该机制的早期受益者之一）。
 
 ## 🛠 开发与构建
 
